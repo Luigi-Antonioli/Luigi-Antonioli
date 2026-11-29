@@ -41,8 +41,8 @@
 
 | Projeto | Descrição | Tecnologias |
 |---|---|---|
-| [**EcoViva**](https://github.com/Luigi-Antonioli/NOME-DO-REPO) | Em desenvolvimento ·| [tecnologias usadas] |
-| [**meuPortfolio**](https://github.com/Luigi-Antonioli/meuPortfolio) | Meu portfólio pessoal, com sobre, conhecimentos e projetos | HTML · CSS |
+| [**EcoViva**](https://github.com/Luigi-Antonioli/NOME-DO-REPO) | Em desenvolvimento ·| HTML · CSS · JavaScript |
+| [**Portfolio**](https://github.com/Luigi-Antonioli/meuPortfolio) | Meu portfólio pessoal, com sobre, conhecimentos e projetos | HTML · CSS · JavaScript |
 
 ---
 
