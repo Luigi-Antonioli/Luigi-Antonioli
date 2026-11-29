@@ -1,4 +1,4 @@
-<h1 align="center">Olá, eu sou o Luigi</h1>
+<h1 align="center">Oii, sou o Luigi</h1>
 
 <p align="center">
   Estudante de Engenharia de Software · Desenvolvedor Full Stack em formação<br>
